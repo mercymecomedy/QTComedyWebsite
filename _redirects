@@ -4,3 +4,6 @@
 # handled natively for directory indexes), so no redirect rules are needed
 # for site pages.
 /lily https://secure.qgiv.com/event/4pawsforabilityservicedogs/account/2539742/ 302
+
+# 1-Year Anniversary Showcase at Lady Justice Brewing
+/showcase https://www.eventbrite.com/e/denver-queer-comedy-showcase-tickets-2007936252383?aff=oddtdtcreator 302
